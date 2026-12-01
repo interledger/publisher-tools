@@ -54,8 +54,8 @@ importers:
         specifier: ^0.9.1
         version: 0.9.1(hono@4.13.16)(zod@4.6.7)
       '@interledger/open-payments':
-        specifier: ^7.4.0
-        version: 7.4.0
+        specifier: ^7.4.1
+        version: 7.4.1
       '@noble/ed25519':
         specifier: ^3.2.0
         version: 3.2.0
@@ -164,8 +164,8 @@ importers:
         version: 3.3.3
     devDependencies:
       '@interledger/open-payments':
-        specifier: ^7.4.0
-        version: 7.4.0
+        specifier: ^7.4.1
+        version: 7.4.1
       '@shared/default-data':
         specifier: workspace:^
         version: link:../shared/default-data
@@ -206,8 +206,8 @@ importers:
         specifier: ^2.1.9
         version: 2.1.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@interledger/open-payments':
-        specifier: ^7.4.0
-        version: 7.4.0
+        specifier: ^7.4.1
+        version: 7.4.1
       '@noble/ed25519':
         specifier: ^3.2.0
         version: 3.2.0
@@ -398,8 +398,8 @@ importers:
   shared/utils:
     devDependencies:
       '@interledger/open-payments':
-        specifier: ^7.4.0
-        version: 7.4.0
+        specifier: ^7.4.1
+        version: 7.4.1
       '@shared/types':
         specifier: workspace:^
         version: link:../types
@@ -1299,14 +1299,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@interledger/http-signature-utils@2.0.3':
-    resolution: {integrity: sha512-/vn6+FxZ3g1A5ZC3vOVivjFns5A6F4lhEmdAGg3W9mD2uADXI575rIBcMdqI3wTOJo7qOXRutPXOG/jXONFs/Q==}
+  '@interledger/http-signature-utils@2.0.4':
+    resolution: {integrity: sha512-NzCMIWxF1Tio7JXp1v8uIeSvKN/9p7fNBQ4VGCdbXXIloV3qSeyu3XujyYm0YsDSL8EOBN47+w6Ra5nhFoYr6Q==}
 
-  '@interledger/open-payments@7.4.0':
-    resolution: {integrity: sha512-VLnHdvQ0J76/72yzJQwvNno9EJG42iAvkHQZmgunIW35DxZrB6QVgShV9fz4k5DH68Mg8KYQR6+60mwmnG/gJg==}
+  '@interledger/open-payments@7.4.1':
+    resolution: {integrity: sha512-aJxKlH7/2Jujbvc2HHXC1Z9O2RLAfcDW/rvy03cs05UcZE5WBFIbl5tvCUvvM7evk5dZYGr6AoeVbsSGVaVh4w==}
 
-  '@interledger/openapi@2.0.4':
-    resolution: {integrity: sha512-3V6xCk2dKnpBiS6ppBDtQsItZ4r1r/YO9T93Pag2yMxIIAe0NAwUfq5yWPYJtNTQ8j2br+z/AwlgWwenxKffWg==}
+  '@interledger/openapi@2.0.5':
+    resolution: {integrity: sha512-gy9/oKR0RgsoVcvV8b/Ij8i9R6PlyZpUgwK/MGVd08ZgpRrV5f3giyme40CBtwxgytDwNm5o0KwdhN67heDN7w==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -3018,9 +3018,6 @@ packages:
     resolution: {integrity: sha512-AC/7JofJvZGrrneWNaEnJeOLUx+JlGt7tNa0wZiRPT4MY1wmfKjt2+6O2p2uz2+skll8OZZmJMNqeke7kKbNgQ==}
     hasBin: true
 
-  jose@4.15.9:
-    resolution: {integrity: sha512-1vUQX+IdDMVPj4k8kOxgUqlcK518yluMuGZwqlr44FS1ppZB/5GWh4rZG89erpOBOJjU/OBsnCVFfapsRz6nEA==}
-
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
 
@@ -4065,11 +4062,6 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  uuid@9.0.1:
-    resolution: {integrity: sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==}
-    deprecated: uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).
-    hasBin: true
-
   valibot@1.4.2:
     resolution: {integrity: sha512-gjdCvJ6d3RyHAneqxMYMW9QMCwYMb3jpOO0IyHZV1bnRHFBHrX3VkIILt5XYR0WhwHiH7Mty8ovuPZ/O3gamrg==}
     peerDependencies:
@@ -5031,26 +5023,23 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@interledger/http-signature-utils@2.0.3':
+  '@interledger/http-signature-utils@2.0.4':
     dependencies:
       http-message-signatures: 1.0.6
       httpbis-digest-headers: 1.0.0
-      jose: 4.15.9
-      uuid: 9.0.1
 
-  '@interledger/open-payments@7.4.0':
+  '@interledger/open-payments@7.4.1':
     dependencies:
-      '@interledger/http-signature-utils': 2.0.3
-      '@interledger/openapi': 2.0.4
+      '@interledger/http-signature-utils': 2.0.4
+      '@interledger/openapi': 2.0.5
       base64url: 3.0.1
       http-message-signatures: 0.1.2
       ky: 1.14.3
       pino: 8.21.0
-      uuid: 9.0.1
     transitivePeerDependencies:
       - supports-color
 
-  '@interledger/openapi@2.0.4':
+  '@interledger/openapi@2.0.5':
     dependencies:
       '@apidevtools/json-schema-ref-parser': 11.9.3
       ajv: 8.20.0
@@ -6984,8 +6973,6 @@ snapshots:
 
   jiti@2.7.0: {}
 
-  jose@4.15.9: {}
-
   js-tokens@4.0.0: {}
 
   js-yaml@4.3.2:
@@ -8127,8 +8114,6 @@ snapshots:
       react: 19.3.1
 
   util-deprecate@1.0.2: {}
-
-  uuid@9.0.1: {}
 
   valibot@1.4.2(typescript@6.0.3):
     optionalDependencies:

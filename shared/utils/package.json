@@ -9,7 +9,7 @@
     "test:watch": "vitest"
   },
   "devDependencies": {
-    "@interledger/open-payments": "^7.4.0",
+    "@interledger/open-payments": "^7.4.1",
     "@shared/types": "workspace:^",
     "vitest": "^4.1.12"
   }
