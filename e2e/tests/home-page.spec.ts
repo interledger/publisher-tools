@@ -102,7 +102,7 @@ test('the WordPress plugin tile opens the plugin in a new tab', async ({
   const newTab = await newTabPromise
 
   await expect(newTab).toHaveURL(
-    /^https:\/\/wordpress\.org\/plugins\/interledger-web-monetization-integration\//,
+    /^https:\/\/wordpress\.org\/plugins\/interledger-web-monetization-integration\/(\?|$)/,
   )
   await expect(newTab.getByText('WordPress plugin page')).toBeVisible()
 })
